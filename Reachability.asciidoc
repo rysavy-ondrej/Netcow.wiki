@@ -1,1 +1,11 @@
-===Reachability===
+# Reachability
+
+## Reachability Domain
+Reachability domain is used to specify properties of reachability model. This model is a graph G=(V,E+I,f,t),where:
+* V is a set of ports
+* E is a set of edges
+* I is a set of idges
+* f: E -> F is labeling of edges with filters
+* t: I -> T is labeling of idges with transformations
+ 
+
