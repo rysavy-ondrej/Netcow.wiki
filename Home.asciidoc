@@ -2,7 +2,7 @@ Netcow solution
 
 The solution contains the following projects:
 
-* link:Reachability
+* link:Reachability[]
 * Policy
 * Configuration
 * Routing
