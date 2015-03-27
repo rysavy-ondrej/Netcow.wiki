@@ -1,0 +1,1 @@
+image::http://www.fit.vutbr.cz/~rysavy/public/imgs/netcow-splash.png[Netcow Splash]
