@@ -9,4 +9,9 @@ Reachability domain is used to specify properties of reachability model. This mo
 * f: E -> F is labeling of edges with filters
 * t: I -> T is labeling of idges with transformations
  
+This domain provides specification for analysis reachability models. However, it does not provide method for computing reachability between two ports. It is because such computation is very costly in Formula. Instead, Reachability tool is used that generates SMT instance from reachability model and call Z3 solver.
+
+## Reachability Calculations
+Calculation of reachability relation is performed by Reachability tool that takes a reachability model, query model and generates a SMT instance that is solved by SMT solver.  
+
 
